@@ -1,0 +1,10 @@
+com\vesit\placement_intel\service\QueryService.class
+com\vesit\placement_intel\config\CacheConfig.class
+com\vesit\placement_intel\dto\QueryRequest.class
+com\vesit\placement_intel\dto\IngestionRequest.class
+com\vesit\placement_intel\dto\QueryResponse.class
+com\vesit\placement_intel\repository\QueryLogRepository.class
+com\vesit\placement_intel\controller\QueryController.class
+com\vesit\placement_intel\model\QueryLog.class
+com\vesit\placement_intel\PlacementIntelApplication.class
+com\vesit\placement_intel\service\PythonInferenceClient.class

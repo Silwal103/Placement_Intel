@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/typography";
+
+@source "../**/*.{js,ts,jsx,tsx}";
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  @apply bg-blue-500/40 text-white;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

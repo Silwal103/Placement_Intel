@@ -1,0 +1,10 @@
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\dto\IngestionRequest.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\model\QueryLog.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\dto\QueryRequest.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\controller\QueryController.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\dto\QueryResponse.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\repository\QueryLogRepository.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\service\PythonInferenceClient.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\PlacementIntelApplication.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\service\QueryService.java
+C:\Users\silwa\placement-intel\java-service\src\placement-intel\src\main\java\com\vesit\placement_intel\config\CacheConfig.java

@@ -1,1 +1,16 @@
 .env
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.pyd
+*.dll
+*.so
+*.dylib
+/.mypy_cache/
+/.pytest_cache/
+.vscode/
+/.ipynb_checkpoints/

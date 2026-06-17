@@ -6,7 +6,7 @@ PlacementIntel is a prototype search assistant for campus placement experiences.
 - PDF ingestion and semantic chunking of placement experience documents
 - Vector search using `all-MiniLM-L6-v2` embeddings and FAISS
 - Company- and topic-specific query filtering
-- Optional answer generation via Google Gemini (requires API key)
+- Answer generation via Google Gemini (requires API key)
 
 ## Quick start (python service)
 

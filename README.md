@@ -1,6 +1,6 @@
 # PlacementIntel
 
-PlacementIntel is a prototype search assistant for campus placement experiences. It ingests placement reports (PDFs), builds a FAISS vector index with sentence-transformers embeddings, and answers company- and topic-specific queries by retrieving relevant excerpts and (optionally) synthesizing answers with an LLM.
+PlacementIntel is a prototype search assistant for campus placement experiences. It ingests placement reports (PDFs), builds a FAISS vector index with sentence-transformers embeddings, and answers company- and topic-specific queries by retrieving relevant excerpts and synthesizing answers with an LLM.
 
 ## Features
 - PDF ingestion and semantic chunking of placement experience documents
